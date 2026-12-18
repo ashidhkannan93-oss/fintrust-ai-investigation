@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+coverage.xml
+data/*.db*
+data/chroma/
+reports/
+results.xml
+data/local-demo.json
+*.log

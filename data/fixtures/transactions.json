@@ -1,0 +1,57 @@
+[
+  {
+    "evidence_id":"EV-TXN-1001","transaction_id":"TXN-98765","customer_id":"CUST-1024",
+    "amount":"45000.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Vista Electronics",
+    "timestamp":"2025-05-01T14:20:00+05:30","transaction_status":"completed","transaction_location":"Mumbai","new_beneficiary":false,"duplicate_ids":[]
+  },
+  {
+    "evidence_id":"EV-TXN-1002","transaction_id":"TXN-98766","customer_id":"CUST-1025",
+    "amount":"1250.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Maple Grocers",
+    "timestamp":"2025-05-02T10:05:12+05:30","transaction_status":"completed","transaction_location":"Pune","new_beneficiary":false,"duplicate_ids":["TXN-98775"]
+  },
+  {
+    "evidence_id":"EV-TXN-1003","transaction_id":"TXN-98767","customer_id":"CUST-1026",
+    "amount":"32000.00","currency":"INR","payment_channel":"Bank transfer","merchant_or_beneficiary":"BEN-4401",
+    "timestamp":"2025-05-03T16:30:00+05:30","transaction_status":"completed","transaction_location":"Chennai","new_beneficiary":true,"duplicate_ids":[]
+  },
+  {
+    "evidence_id":"EV-TXN-1004","transaction_id":"TXN-98768","customer_id":"CUST-1027",
+    "amount":"900.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Lantern Tickets",
+    "timestamp":"2025-05-04T12:10:00+05:30","transaction_status":"completed","transaction_location":"Delhi","new_beneficiary":false,"duplicate_ids":[]
+  },
+  {
+    "evidence_id":"EV-TXN-1005","transaction_id":"TXN-98769","customer_id":"CUST-1028",
+    "amount":"5200.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Amber Apparel",
+    "timestamp":"2025-05-05T19:35:00+05:30","transaction_status":"completed","transaction_location":"Kolkata","new_beneficiary":false,"duplicate_ids":[]
+  },
+  {
+    "evidence_id":"EV-TXN-1006","transaction_id":"TXN-98770","customer_id":"CUST-1029",
+    "amount":"6600.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"River Sports",
+    "timestamp":"2025-05-06T14:01:00+05:30","transaction_status":"completed","transaction_location":"Delhi","new_beneficiary":false,"duplicate_ids":[]
+  },
+  {
+    "evidence_id":"EV-TXN-1007","transaction_id":"TXN-98771","customer_id":"CUST-1030",
+    "amount":"410.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Cobalt Cafe",
+    "timestamp":"2025-05-07T08:30:00+05:30","transaction_status":"completed","transaction_location":"Mumbai","new_beneficiary":false,"duplicate_ids":[]
+  },
+  {
+    "evidence_id":"EV-TXN-1008","transaction_id":"TXN-98772","customer_id":"CUST-1031",
+    "amount":"3100.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Elm Furnishings",
+    "timestamp":"2025-05-08T15:10:00+05:30","transaction_status":"completed","transaction_location":"Kochi","new_beneficiary":false,"duplicate_ids":[],"simulate_outage":true
+  },
+  {
+    "evidence_id":"EV-TXN-1009","transaction_id":"TXN-98773","customer_id":"CUST-1032",
+    "amount":"2700.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Sage Books",
+    "timestamp":"2025-05-09T09:05:00+05:30","transaction_status":"completed","transaction_location":"Jaipur","new_beneficiary":false,"duplicate_ids":[]
+  },
+  {
+    "evidence_id":"EV-TXN-1010","transaction_id":"TXN-98774","customer_id":"CUST-1033",
+    "amount":"1800.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Orbit Stationery",
+    "timestamp":"2025-05-10T16:25:00+05:30","transaction_status":"completed","transaction_location":"Hyderabad","new_beneficiary":false,"duplicate_ids":[]
+  },
+  {
+    "evidence_id":"EV-TXN-1011","transaction_id":"TXN-98775","customer_id":"CUST-1025",
+    "amount":"1250.00","currency":"INR","payment_channel":"Online card payment","merchant_or_beneficiary":"Maple Grocers",
+    "timestamp":"2025-05-02T10:05:00+05:30","transaction_status":"completed","transaction_location":"Pune","new_beneficiary":false,"duplicate_ids":["TXN-98766"]
+  }
+]

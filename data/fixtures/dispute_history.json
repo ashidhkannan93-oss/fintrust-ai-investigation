@@ -1,0 +1,17 @@
+[
+  {"evidence_id":"EV-HIST-1001","customer_id":"CUST-1024","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {"evidence_id":"EV-HIST-1002","customer_id":"CUST-1025","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {"evidence_id":"EV-HIST-1003","customer_id":"CUST-1026","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {"evidence_id":"EV-HIST-1004","customer_id":"CUST-1027","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {"evidence_id":"EV-HIST-1005","customer_id":"CUST-1028","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {"evidence_id":"EV-HIST-1006","customer_id":"CUST-1029","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {"evidence_id":"EV-HIST-1007","customer_id":"CUST-1030","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {"evidence_id":"EV-HIST-1008","customer_id":"CUST-1031","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {"evidence_id":"EV-HIST-1009","customer_id":"CUST-1032","prior_dispute_count":0,"previous_disputes":[],"previous_review_outcomes":[],"available_timestamps":[]},
+  {
+    "evidence_id":"EV-HIST-1010","customer_id":"CUST-1033","prior_dispute_count":4,
+    "previous_disputes":["DSP-0140","DSP-0203","DSP-0251","DSP-0318"],
+    "previous_review_outcomes":["resolved","withdrawn","resolved",null],
+    "available_timestamps":["2024-06-01T10:25:00+05:30","2024-09-10T11:42:00+05:30","2024-12-16T14:07:00+05:30","2025-03-02T09:34:00+05:30"]
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {"evidence_id":"EV-CONF-1001","case_id":"BFS-FRD-1001","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null},
+  {"evidence_id":"EV-CONF-1002","case_id":"BFS-FRD-1002","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null},
+  {"evidence_id":"EV-CONF-1003","case_id":"BFS-FRD-1003","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null},
+  {"evidence_id":"EV-CONF-1004","case_id":"BFS-FRD-1004","verified_confirmation_status":"confirmed","confirmation_source":"secure_in_app_message","verification_timestamp":"2025-05-04T16:23:08+05:30"},
+  {"evidence_id":"EV-CONF-1005","case_id":"BFS-FRD-1005","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null},
+  {"evidence_id":"EV-CONF-1006","case_id":"BFS-FRD-1006","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null},
+  {"evidence_id":"EV-CONF-1007","case_id":"BFS-FRD-1007","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null},
+  {"evidence_id":"EV-CONF-1008","case_id":"BFS-FRD-1008","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null},
+  {"evidence_id":"EV-CONF-1009","case_id":"BFS-FRD-1009","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null},
+  {"evidence_id":"EV-CONF-1010","case_id":"BFS-FRD-1010","verified_confirmation_status":"not_confirmed","confirmation_source":null,"verification_timestamp":null}
+]
